@@ -3,20 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Meine Webseite</title>
-    <style>
-        body {
-            font-family: system-ui, sans-serif;
-            max-width: 700px;
-            margin: 40px auto;
-            padding: 0 20px;
-            line-height: 1.6;
-        }
-        h1 { color: #222; }
-    </style>
+    <title>Willkommen</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Willkommen</h1>
-    <p>Das ist meine erste Webseite auf GitHub Pages.</p>
+    <header>
+        <div class="brand">Dein Name</div>
+        <nav>
+            <a href="index.html" class="active">Willkommen</a>
+            <a href="cv.html">CV</a>
+            <a href="kontakt.html">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Willkommen</h1>
+        <p class="lead">Schön, dass du hier bist.</p>
+        <p class="notice">Seite am Entstehen...</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Dein Name</p>
+    </footer>
 </body>
 </html>
